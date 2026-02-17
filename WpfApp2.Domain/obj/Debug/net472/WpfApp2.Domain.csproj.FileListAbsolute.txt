@@ -1,0 +1,9 @@
+C:\Users\BIPL\source\repos\WpfApp2\WpfApp2.Domain\obj\Debug\net472\WpfApp2.Domain.csproj.AssemblyReference.cache
+C:\Users\BIPL\source\repos\WpfApp2\WpfApp2.Domain\obj\Debug\net472\WpfApp2.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BIPL\source\repos\WpfApp2\WpfApp2.Domain\obj\Debug\net472\WpfApp2.Domain.AssemblyInfoInputs.cache
+C:\Users\BIPL\source\repos\WpfApp2\WpfApp2.Domain\obj\Debug\net472\WpfApp2.Domain.AssemblyInfo.cs
+C:\Users\BIPL\source\repos\WpfApp2\WpfApp2.Domain\obj\Debug\net472\WpfApp2.Domain.csproj.CoreCompileInputs.cache
+C:\Users\BIPL\source\repos\WpfApp2\WpfApp2.Domain\bin\Debug\net472\WpfApp2.Domain.dll
+C:\Users\BIPL\source\repos\WpfApp2\WpfApp2.Domain\bin\Debug\net472\WpfApp2.Domain.pdb
+C:\Users\BIPL\source\repos\WpfApp2\WpfApp2.Domain\obj\Debug\net472\WpfApp2.Domain.dll
+C:\Users\BIPL\source\repos\WpfApp2\WpfApp2.Domain\obj\Debug\net472\WpfApp2.Domain.pdb

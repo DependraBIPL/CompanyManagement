@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/WpfApp2/">
+    <Project Path="WpfApp2/WpfApp2.Presentation.csproj" Id="b07b7933-7fde-4d53-b86d-5a9aaa638580" />
+  </Folder>
+  <Project Path="WpfApp2.Controller/WpfApp2.Controller.csproj" />
+  <Project Path="WpfApp2.Domain/WpfApp2.Domain.csproj" />
+  <Project Path="WpfApp2.Infrastructure/WpfApp2.Infrastructure.csproj" />
+</Solution>

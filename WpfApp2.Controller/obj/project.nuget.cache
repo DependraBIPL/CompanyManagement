@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "t2vj8bzsceA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\BIPL\\source\\repos\\WpfApp2\\WpfApp2.Controller\\WpfApp2.Controller.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BIPL\\.nuget\\packages\\entityframework\\6.5.1\\entityframework.6.5.1.nupkg.sha512"
+  ],
+  "logs": []
+}

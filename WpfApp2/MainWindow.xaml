@@ -1,0 +1,27 @@
+﻿<Window x:Class="WpfApp2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:WpfApp2.Presentation.ViewModels"
+        Title="Company Management System" Height="300" Width="400"
+        WindowStartupLocation="CenterScreen">
+    <Window.DataContext>
+        <vm:MainWindowViewModel/>
+    </Window.DataContext>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Button Grid.Row="2" Content="Create Company" 
+                Command="{Binding CreateCompanyCommand}"
+                Height="40" FontSize="16" FontWeight="Bold" Margin="100,44,84,-44"/>
+
+        <Button Grid.Row="2" Content="Load Company" 
+                Command="{Binding LoadCompanyCommand}"
+                Height="40" FontSize="16" FontWeight="Bold" Margin="100,122,84,-122"/>
+        <Label Content="Company Management System" HorizontalAlignment="Left" Height="28" Margin="91,0,0,0" Grid.Row="1" VerticalAlignment="Top" Width="183" Grid.RowSpan="2"/>
+    </Grid>
+</Window>
